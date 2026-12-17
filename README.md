@@ -22,9 +22,16 @@ The layout design tries to adhere to the following concepts as much as possible:
 
 - PU/PD: Page Up/Page Down
 - 1P: 1Password
-- D1/D2/D3/D4: macOS shortcuts for navigating virtual desktops
+- D1/D2/D3/D4: Alt + 1/2/3/4 to switch workspaces
 - BP/BN/BC: Bluetooth Previous/Next/Clear
 - tmux: Ctrl + B (tmux shortcut)
+
+### ZMK Studio
+
+Flash the left Corne firmware from GitHub Actions on a computer that can write to
+the `NICENANO` drive. Connect to the keyboard in [ZMK Studio](https://zmk.studio/),
+then tap the rightmost thumb key and press **W** on the SYSTEM layer to unlock
+editing. Use the native Studio app for Bluetooth on macOS or Windows.
 
 ## References
 

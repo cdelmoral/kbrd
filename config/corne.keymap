@@ -93,8 +93,8 @@
     layer_3 {
       label = "SYSTEM";
       bindings = <
-        &none &kp LC(LG(Q)) &none &none         &none          &kp PG_UP  &kp C_VOL_UP &kp C_PLAY &kp C_PREV &kp C_NEXT &none      &none
-        &none &none         &none &kp LG(LS(X)) &kp LG(LS(N4)) &kp PG_DN  &kp C_VOL_DN &kp LC(N1) &kp LC(N2) &kp LC(N3) &kp LC(N4) &none
+        &none &kp LC(LG(Q)) &studio_unlock &none &none          &kp PG_UP  &kp C_VOL_UP &kp C_PLAY &kp C_PREV &kp C_NEXT &none      &none
+        &none &none         &none &kp LG(LS(X)) &kp LG(LS(N4)) &kp PG_DN  &kp C_VOL_DN &kp LA(N1) &kp LA(N2) &kp LA(N3) &kp LA(N4) &none
         &none &none         &none &none         &none          &none      &kp C_MUTE   &none      &bt BT_PRV &bt BT_NXT &bt BT_CLR &none
                             &none &kp BSPC      &kp LSHFT      &kp SPACE  &to L0       &none
       >;
